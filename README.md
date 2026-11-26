@@ -210,3 +210,7 @@ ros2 run controllers gap_follow
 ```
 
 Una vez ejecutado el nodo, el vehículo **comenzará a moverse autónomamente por la pista de Zandvoort** registrando los tiempos por vuelta en la consola.
+
+### Telemetria
+https://espolec-my.sharepoint.com/:u:/r/personal/josaumor_espol_edu_ec/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjosaumor%5Fespol%5Fedu%5Fec%2FDocuments%2Ftelemetria%5Fparte1%2Ecsv%2Ezip&parent=%2Fpersonal%2Fjosaumor%5Fespol%5Fedu%5Fec%2FDocuments&share=cQrKmLVA7hyJSLsZTe0xt%5FbhEgUCGtuSEq3gv1PsAx1JEEQ2og
+
